@@ -24,7 +24,5 @@
 - **RK_PY (Custom Module)**
 - **Backend (Custom Module)**
 
----
 
-## 📂 Project Structure
 
